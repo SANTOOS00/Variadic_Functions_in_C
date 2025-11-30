@@ -15,5 +15,5 @@ void print(int number, ...)
 }
 int main()
 {
-    print(1,3,2,5,44);
+    print(1,3,2,5,4);
 }
